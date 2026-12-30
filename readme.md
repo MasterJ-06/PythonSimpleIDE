@@ -7,7 +7,7 @@
 * [Creator](#creator)
 
 ## General info
-This project is a text adventure written in java.
+This project is a simple IDE that can run .py and .js files.
 
 ## Setup
 This program was programmed natively in python 3.12.

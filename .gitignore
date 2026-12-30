@@ -4,3 +4,6 @@ out
 *.iws
 *.iml
 .idea
+
+# venv
+venv/
